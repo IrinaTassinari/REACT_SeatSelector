@@ -1,0 +1,18 @@
+.seat_row{
+    display: flex;
+    gap: 10px;
+}
+.btn_container{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.seat_btn{
+    border: 1px solid grey;
+    border-radius: 8px;
+    padding: 8px 10px;
+}
+.selected{
+    color: white;
+    background-color: rgb(78, 145, 78);
+}
